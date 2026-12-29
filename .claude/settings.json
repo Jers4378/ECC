@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Metricool_Social_Media_Management__getScheduledPosts",
+      "mcp__Metricool_Social_Media_Management__getAnalyticsDataByMetrics",
+      "mcp__Elevenlabs_MCP__creative_get_flow_run_status",
+      "mcp__claude-code-remote__list_repos",
+      "mcp__claude-code-remote__get_environment",
+      "mcp__claude-code-remote__read_documentation",
+      "mcp__Elevenlabs_MCP__account_get_usage",
+      "mcp__Elevenlabs_MCP__creative_list_voices"
+    ]
+  }
+}
